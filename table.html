@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <table border="black" >
+        <caption> FOOD MENU</caption>
+        <thead>
+            <tr>
+                <th rowspan="2">Items</th>
+                <th colspan="2">price</th>
+                
+            </tr>
+            <tr> 
+                <th>INR</th>
+                <TH>USD</TH>
+            </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td>apple</td>
+            <td>45</td>
+            <TD>0.25</TD>
+        </tr>
+        <tr>
+            <td>mango</td>
+            <td>26</td>
+            <td>0.265</td>
+        </tr>
+        <tr>
+            <td>banana </td>
+            <td>12</td>
+            <td>0.354</td>
+        </tr>
+        </tbody>
+        <tfoot>
+        <tr>
+            <td><B>TOTAL</B></td>
+            <td><B>158</B></td>
+            <td><b>13</b></td>
+        </tr>
+        </tfoot>
+    </table>
+    <hr>
+    <table border="black">
+        <thead>
+            <th rowspan="2" >GENDER</th>
+            <th colspan="2">AVENGERS</th>
+            <TH rowspan="2">RED EYSE</TH>
+        <TR>
+            <TH>HEIGHT</TH>
+            <TH>WEIGHT</TH>
+        </TR>
+        </thead>
+        <tbody>
+         <tr>
+            <td>Male</td>
+            <td>1.9</td>
+            <td>0.0003</td>
+            <td>40%</td>
+         </tr>
+         <tr> 
+            <td>female</td>
+            <td>1.7</td>
+            <td>0.002</td>
+            <td>43%</td>
+         </tr>
+        </tbody>
+        <tfoot></tfoot>
+    </table>
+    <hr>
+
+    <form action="/submit">
+        <div>
+        <label for="username" >Username:</label>
+        <input type ="text" id="username" placeholder="enter your username " name="username"/>
+        </div>
+       <div>
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="type you password" name="password"/>
+       </div>
+       <div>
+         <button type="submit">submit</button>
+         <button type="reset">reset</button>
+       </div>
+    </form>
+    <form action="https://www.google.com/search">
+        <div>
+            <label for ="search">search</label>
+            <input type="search" placeholder="serch on youtube" name="q">
+            <button>serch </button>
+        </div>
+    </form>
+    <form action="/server">
+     <label for ="age">i am 22+</label>
+     <input type="checkbox" id="age" name="age" >
+     <button>ssubbmit</button>
+     <hr>
+     <input type="radio" name="fruit" id="apple" value="apple">
+     <label for="apple">apple</label>
+       <input type="radio" name="fruit" id="mango" value="mango">
+     <label for="mango">mango</label>
+       <input type="radio" name="fruit" id="banana" value="banana">
+     <label for="banana">banana</label>
+       <input type="radio" name="fruit" id="orenge" value="orenge" checked>
+     <label for="orenge">orenge</label>
+     <button>submit</button>
+     <hr>
+     chose you state 
+     <select name="state" id="state">
+        <option>Selet you option</option>
+        <option value="wb" >WESTBENGAL</option>
+        <option value="bihar"> BIHAR</option>
+         <option value="mamu">mamu</option>
+     </select>
+     <hr>
+     <label for="vol">Selet your volume : </label>
+     <input type="range" id="vol" min="0" max="100" name="volume" step="10" value="70"> 
+
+
+     <button>hellow</button>
+     <HR>
+     <textarea name="message" id="message" cols="30" rows="2" placeholder="type your message here"></textarea>
+     <label for="message">GIVE YOU FEEDBACK:</label>
+     <DIV>
+     <button>SUBMIT</button>
+     <button type="reset">reset</button>
+     </DIV>
+     
+    </form>
+    <div>
+        <h1>REGISTRATION FROM :</h1>
+    
+    <FORM action="/SERVER">
+        <DIV>
+        <label for="name" > NAME</label>
+        </DIV>
+        <DIV>
+        <input type="text" id="name" name=" FIRST name " placeholder="FIRST NAME " >
+        <input type="text" id="name" name=" LAST name " placeholder="LAST NAME " >
+        </DIV>
+        <DIV>
+             PLEASE SELECT YOUR GENDER :
+        <select NAME="GENDER" ID="GENDER">
+            <option value="MALE" >MALE</option>
+            <OPTION VALUE="female"> FEMALE</OPTION>
+            <OPTION value="3rd GENDER">3rd GENDER</OPTION>
+        </select>
+        </DIV>
+       <DIV>
+         DO YOU AGREE TO ALL TERM OF SERVICE ?
+        <input TYPE="checkbox" ID="YES" NAME="TERM" checked>
+         <label FOR="YES">YES, I AGREE</label>
+       </DIV>
+       <DIV>
+        <BUTTon type="submit">SUBMIT</BUTTon>
+       </DIV>
+       
+    </FORM>    
+    </div>
+    <form>
+        
+    </form>
+
+
+    
+
+
+</body>
+</html>
